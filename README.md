@@ -15,6 +15,8 @@ BComHons Graduate | Aspiring Ethical Hacker | Python Learner
 - Networking & Ports
 - GitHub
 - Ethical Hacking
+- HTML
+- SQL 
 
 ## My Projects
 - 🧮 **calculator** - My first Python calculator
